@@ -1,0 +1,1 @@
+README: Polirovka_style mobile build. Use Netlify Drop or GitHub upload as described.
